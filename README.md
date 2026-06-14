@@ -53,7 +53,7 @@ There's also an optional **decision journal** — log the call and its flip-cond
 
 ## Install for Claude
 
-1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.0/the-quorum.skill) from the latest release, then add it through your Skills settings.
+1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.1/the-quorum.skill) from the latest release, then add it through your Skills settings.
 2. Add it to Claude via your Skills settings.
 3. Convene:
 
@@ -91,6 +91,14 @@ Restart Codex after installation.
 - **Relocate** to a new city?
 
 The skill is most useful on decisions with real built-in tension — where smart people would genuinely disagree.
+
+### Try it in three minutes
+
+Start with the worked quick demo:
+
+- [Quick demo: decide between a broad onboarding rebuild and a targeted diagnostic path](examples/quick-demo.md)
+
+It shows a realistic decision, a copy-paste prompt, the expected council output shape, and the natural next step into Test Drive.
 
 ---
 
@@ -146,6 +154,7 @@ the-quorum/
 │   ├── report-template.html      # the dashboard scaffold (themeable)
 │   └── decision-journal.md       # the calibration loop
 ├── examples/
+│   ├── quick-demo.md             # markdown quick start
 │   ├── growth-allocation.html    # worked example — council relocates the decision
 │   ├── hiring-decision.html      # worked example — a real split
 │   └── side-project-leap.html    # worked example — council rejects the framing
