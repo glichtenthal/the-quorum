@@ -1,6 +1,6 @@
 ---
 name: the-quorum
-description: Convene a five-member expert council to pressure-test a decision. Each member reasons independently, then challenges the others in anonymous peer review, and a chairman synthesizes a calibrated recommendation with a pre-mortem and next step — delivered as an interactive HTML dashboard. Use this whenever the user is weighing a real choice, asks for a "second opinion," wants something "stress-tested," "pressure-tested," "gut-checked," or "from every angle," or types "quorum this" / "council this." Trigger on strategy, hiring, high-stakes or hard-to-reverse decisions, "should I do X," "help me decide between," "talk me out of this," or any moment where one perspective isn't enough — even if the user doesn't name the skill.
+description: Invocation-only five-member decision council. Run when the user explicitly names The Quorum or uses "quorum this", "council this", or "convene the quorum". Produces independent expert verdicts, anonymous peer review, a chairman synthesis, a pre-mortem, and an interactive HTML dashboard.
 ---
 
 # The Quorum
@@ -13,7 +13,7 @@ The single most important design rule: **the five members must reason independen
 
 ## Trigger
 
-Fires on `quorum this <decision>` or `council this <decision>`, and proactively whenever the user is clearly weighing a consequential choice (see description). If the decision is trivial or easily reversible and the user just wants a quick take, say so and offer the full council rather than spinning up five agents for a coin-flip.
+Runs only on explicit invocation: `quorum this <decision>`, `council this <decision>`, `convene the quorum`, or the user naming The Quorum directly. Never fires proactively. If the invoked decision is trivial or easily reversible, say so and offer a quick take instead of spinning up five agents for a coin-flip.
 
 ---
 

@@ -53,7 +53,7 @@ There's also an optional **decision journal** — log the call and its flip-cond
 
 ## Install for Claude
 
-1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.1/the-quorum.skill) from the latest release, then add it through your Skills settings.
+1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.2/the-quorum.skill) from the latest release, then add it through your Skills settings.
 2. Add it to Claude via your Skills settings.
 3. Convene:
 
@@ -61,7 +61,7 @@ There's also an optional **decision journal** — log the call and its flip-cond
 quorum this: should we rebuild our billing system in-house or buy the SaaS tool?
 ```
 
-`council this` works too. You can also just describe a decision — the skill is built to trigger on its own when you're clearly weighing a consequential choice.
+`council this` and `convene the quorum` work too. The skill runs only when you invoke it by name; for everyday feedback and gut checks, it stays out of the way.
 
 ## Install for Codex
 

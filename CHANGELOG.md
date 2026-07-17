@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2 - 2026-07-17
+
+- Made council activation explicit: invoke The Quorum by name, with `quorum this`, `council this`, or `convene the quorum`.
+- Kept everyday feedback, critique, and quick decision checks with Ground Truth so the full council remains intentional.
+
 ## v1.1 - 2026-06-13
 
 - Added a markdown quick-demo example alongside the existing dashboard examples.
