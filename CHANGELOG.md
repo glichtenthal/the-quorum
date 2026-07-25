@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3 - 2026-07-25
+
+- The Quorum now runs on explicit invocation only.
+- Use "quorum this," "council this," or "convene the quorum."
+- Previously it could activate on decision context without being named.
+- Updates install instructions for the current user-skill location.
+
 ## v1.2 - 2026-07-17
 
 - Made council activation explicit: invoke The Quorum by name, with `quorum this`, `council this`, or `convene the quorum`.

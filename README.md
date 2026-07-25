@@ -68,7 +68,7 @@ quorum this: should we rebuild our billing system in-house or buy the SaaS tool?
 Ask Codex:
 
 ```text
-Install my Quorum skill from https://github.com/glichtenthal/the-quorum
+Install my Quorum skill from https://github.com/glichtenthal/the-quorum into ~/.agents/skills
 ```
 
 Or install manually:
@@ -77,8 +77,16 @@ Or install manually:
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo glichtenthal/the-quorum \
   --path . \
-  --name the-quorum
+  --name the-quorum \
+  --dest ~/.agents/skills
 ```
+
+Codex 0.95.0 and newer loads user skills from `~/.agents/skills`. For Codex
+0.94.x and older, install the complete folder at `~/.codex/skills/the-quorum`
+instead.
+
+Do not install the skill in both locations. Duplicate-name skills can fail
+silently when invoked by bare name.
 
 Restart Codex after installation.
 
