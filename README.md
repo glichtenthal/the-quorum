@@ -53,7 +53,7 @@ There's also an optional **decision journal** — log the call and its flip-cond
 
 ## Install for Claude
 
-1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.2/the-quorum.skill) from the latest release, then add it through your Skills settings.
+1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.3/the-quorum.skill) from the latest release, then add it through your Skills settings.
 2. Add it to Claude via your Skills settings.
 3. Convene:
 
