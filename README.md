@@ -68,7 +68,7 @@ quorum this: should we rebuild our billing system in-house or buy the SaaS tool?
 Ask Codex:
 
 ```text
-Install my Quorum skill from https://github.com/glichtenthal/the-quorum into ~/.agents/skills
+Install The Quorum v1.3 into ~/.agents/skills
 ```
 
 Or install manually:
@@ -77,8 +77,16 @@ Or install manually:
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo glichtenthal/the-quorum \
   --path . \
+  --ref v1.3 \
+  --method download \
   --name the-quorum \
   --dest ~/.agents/skills
+```
+
+Already installed? The installer will not overwrite an existing copy. Move it first:
+
+```bash
+mv ~/.agents/skills/the-quorum ~/.agents/the-quorum-backup-$(date +%Y%m%d-%H%M%S)
 ```
 
 Codex 0.95.0 and newer loads user skills from `~/.agents/skills`. For Codex
