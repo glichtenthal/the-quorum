@@ -1,6 +1,6 @@
 ---
 name: the-quorum
-description: Invocation-only five-member decision council. Run when the user explicitly names The Quorum or uses "quorum this", "council this", or "convene the quorum". Produces independent expert verdicts, anonymous peer review, a chairman synthesis, a pre-mortem, and an interactive HTML dashboard.
+description: Invocation-only five-member decision council. Run only when the user asks to invoke or convene The Quorum, including "quorum this", "council this", or "convene the quorum". Do not run when the user merely mentions The Quorum, asks how it works, or asks to prepare material for it. Produces independent expert verdicts, anonymous peer review, a chairman synthesis, a pre-mortem, and an interactive HTML dashboard.
 ---
 
 # The Quorum
@@ -13,7 +13,7 @@ The single most important design rule: **the five members must reason independen
 
 ## Trigger
 
-Runs only on explicit invocation: `quorum this <decision>`, `council this <decision>`, `convene the quorum`, or the user naming The Quorum directly. Never fires proactively. If the invoked decision is trivial or easily reversible, say so and offer a quick take instead of spinning up five agents for a coin-flip.
+Runs only when the user asks to invoke or convene it: `quorum this <decision>`, `council this <decision>`, `convene the quorum`, or a direct request to use The Quorum on a decision. Merely mentioning The Quorum, asking how it works, or asking to prepare material for it is not invocation. Never fires proactively. If the invoked decision is trivial or easily reversible, say so and offer a quick take instead of spinning up five agents for a coin-flip.
 
 ---
 

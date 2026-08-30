@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4 - 2026-08-30
+
+- Enforces explicit-only invocation in Codex metadata.
+- Clarifies that mentioning The Quorum, asking how it works, or preparing material for it does not invoke the council.
+
 ## v1.3 - 2026-07-25
 
 - The Quorum now runs on explicit invocation only.

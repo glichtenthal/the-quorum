@@ -53,7 +53,7 @@ There's also an optional **decision journal** — log the call and its flip-cond
 
 ## Install for Claude
 
-1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.3/the-quorum.skill) from the latest release, then add it through your Skills settings.
+1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.4/the-quorum.skill) from the latest release, then add it through your Skills settings.
 2. Add it to Claude via your Skills settings.
 3. Convene:
 
@@ -68,7 +68,7 @@ quorum this: should we rebuild our billing system in-house or buy the SaaS tool?
 Ask Codex:
 
 ```text
-Install The Quorum v1.3 into ~/.agents/skills
+Install The Quorum v1.4 into ~/.agents/skills
 ```
 
 Or install manually:
@@ -77,7 +77,7 @@ Or install manually:
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo glichtenthal/the-quorum \
   --path . \
-  --ref v1.3 \
+  --ref v1.4 \
   --method download \
   --name the-quorum \
   --dest ~/.agents/skills
