@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4.1 - 2026-08-30
+
+- Replaces the incomplete self-packaging example with a reproducible skill-creator workflow.
+- Removes a duplicate Claude installation step.
+
 ## v1.4 - 2026-08-30
 
 - Enforces explicit-only invocation in Codex metadata.

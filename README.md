@@ -53,9 +53,8 @@ There's also an optional **decision journal** — log the call and its flip-cond
 
 ## Install for Claude
 
-1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.4/the-quorum.skill) from the latest release, then add it through your Skills settings.
-2. Add it to Claude via your Skills settings.
-3. Convene:
+1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.4.1/the-quorum.skill) from the latest release, then add it through your Skills settings.
+2. Convene:
 
 ```
 quorum this: should we rebuild our billing system in-house or buy the SaaS tool?
@@ -68,7 +67,7 @@ quorum this: should we rebuild our billing system in-house or buy the SaaS tool?
 Ask Codex:
 
 ```text
-Install The Quorum v1.4 into ~/.agents/skills
+Install The Quorum v1.4.1 into ~/.agents/skills
 ```
 
 Or install manually:
@@ -77,7 +76,7 @@ Or install manually:
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo glichtenthal/the-quorum \
   --path . \
-  --ref v1.4 \
+  --ref v1.4.1 \
   --method download \
   --name the-quorum \
   --dest ~/.agents/skills
@@ -147,10 +146,18 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## Build the `.skill` yourself
 
-The repo *is* the skill. To package it into an installable file, use the packager from Anthropic's [skill-creator](https://github.com/anthropics/skills) tooling:
+The repo *is* the skill. Package it with Anthropic's [skill-creator](https://github.com/anthropics/skills) tooling:
 
 ```bash
-python -m scripts.package_skill path/to/the-quorum
+git clone --depth 1 https://github.com/anthropics/skills.git anthropic-skills
+cd anthropic-skills/skills/skill-creator
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install PyYAML
+stage_dir=$(mktemp -d)
+mkdir "$stage_dir/the-quorum"
+rsync -a --exclude '.git' /absolute/path/to/the-quorum/ "$stage_dir/the-quorum/"
+python -m scripts.package_skill "$stage_dir/the-quorum" /absolute/path/to/output
 ```
 
 ## Repo layout
