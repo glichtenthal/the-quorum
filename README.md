@@ -1,6 +1,6 @@
 # The Quorum
 
-![The Quorum. Five expert lenses. One calibrated call. Keep dissent visible. Five people sit at a round table. One is turned at a different angle. Claude + Codex.](assets/social-preview.png)
+<img src="assets/social-preview.png" width="520" alt="The Quorum. Five expert lenses. One calibrated call. Keep dissent visible. Five people sit at a round table. One is turned at a different angle. Claude + Codex.">
 
 **A decision gets sharper when it survives disagreement.**
 
