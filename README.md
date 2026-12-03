@@ -51,6 +51,8 @@ There's also an optional **decision journal** — log the call and its flip-cond
 
 ---
 
+Using ChatGPT Work? [Download the skill and follow the install steps](https://glichtenthal.github.io/agent-skills/the-quorum/#install).
+
 ## Install for Claude
 
 1. Download [the-quorum.skill](https://github.com/glichtenthal/the-quorum/releases/download/v1.4.1/the-quorum.skill) from the latest release, then add it through your Skills settings.
